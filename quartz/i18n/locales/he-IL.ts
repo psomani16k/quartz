@@ -37,7 +37,7 @@ export default {
       title: "סייר",
     },
     footer: {
-      createdWith: "נוצר באמצעות",
+      blog: "נוצר באמצעות",
     },
     graph: {
       title: "מבט גרף",

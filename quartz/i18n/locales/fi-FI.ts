@@ -36,7 +36,7 @@ export default {
       title: "Selain",
     },
     footer: {
-      createdWith: "Luotu käyttäen",
+      blog: "Luotu käyttäen",
     },
     graph: {
       title: "Verkkonäkymä",

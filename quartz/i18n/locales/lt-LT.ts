@@ -36,7 +36,7 @@ export default {
       title: "Naršyklė",
     },
     footer: {
-      createdWith: "Sukurta Su",
+      blog: "Sukurta Su",
     },
     graph: {
       title: "Grafiko Vaizdas",

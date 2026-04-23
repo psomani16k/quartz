@@ -37,7 +37,7 @@ export default {
       title: "مطالب",
     },
     footer: {
-      createdWith: "ساخته شده با",
+      blog: "ساخته شده با",
     },
     graph: {
       title: "نمای گراف",

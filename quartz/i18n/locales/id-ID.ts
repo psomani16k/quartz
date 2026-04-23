@@ -36,7 +36,7 @@ export default {
       title: "Penjelajah",
     },
     footer: {
-      createdWith: "Dibuat dengan",
+      blog: "Dibuat dengan",
     },
     graph: {
       title: "Tampilan Grafik",

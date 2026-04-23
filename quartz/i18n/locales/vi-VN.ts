@@ -36,7 +36,7 @@ export default {
       title: "Nội dung",
     },
     footer: {
-      createdWith: "Được tạo bằng",
+      blog: "Được tạo bằng",
     },
     graph: {
       title: "Sơ đồ",

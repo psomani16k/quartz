@@ -36,7 +36,7 @@ export default {
       title: "Utforsker",
     },
     footer: {
-      createdWith: "Laget med",
+      blog: "Laget med",
     },
     graph: {
       title: "Graf-visning",

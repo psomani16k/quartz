@@ -36,7 +36,7 @@ export default {
       title: "Procházet",
     },
     footer: {
-      createdWith: "Vytvořeno pomocí",
+      blog: "Vytvořeno pomocí",
     },
     graph: {
       title: "Graf",

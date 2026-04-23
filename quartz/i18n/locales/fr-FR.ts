@@ -36,7 +36,7 @@ export default {
       title: "Explorateur",
     },
     footer: {
-      createdWith: "Créé avec",
+      blog: "Créé avec",
     },
     graph: {
       title: "Vue Graphique",

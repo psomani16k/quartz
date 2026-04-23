@@ -36,7 +36,7 @@ export default {
       title: "Explorator",
     },
     footer: {
-      createdWith: "Creat cu",
+      blog: "Creat cu",
     },
     graph: {
       title: "Graf",

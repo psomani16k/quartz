@@ -36,7 +36,7 @@ export default {
       title: "Проводник",
     },
     footer: {
-      createdWith: "Создано с помощью",
+      blog: "Создано с помощью",
     },
     graph: {
       title: "Вид графа",

@@ -36,7 +36,7 @@ export default {
       title: "Verkenner",
     },
     footer: {
-      createdWith: "Gemaakt met",
+      blog: "Gemaakt met",
     },
     graph: {
       title: "Grafiekweergave",

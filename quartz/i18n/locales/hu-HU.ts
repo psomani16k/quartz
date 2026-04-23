@@ -36,7 +36,7 @@ export default {
       title: "Fájlböngésző",
     },
     footer: {
-      createdWith: "Készítve ezzel:",
+      blog: "Készítve ezzel:",
     },
     graph: {
       title: "Grafikonnézet",
